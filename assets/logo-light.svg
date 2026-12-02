@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="120 390 1036 534">
+  <title>Gecko Studio</title>
+  <!-- Full logo for light backgrounds: logo.svg with deeper brand colors (the neon lime and cyan wash out on light grays) and a dark playhead ring. Same shapes; change both files together. -->
+
+  <!-- fast-forward arrows; the first one's tail curls around the snout -->
+  <path d="M886,428 C886,414 898,409 908,419 L998,508 C1007,517 1007,531 998,540 L908,629 C898,639 886,634 886,620 V584 C912,570 926,548 926,522 C926,496 912,476 886,464 Z" fill="#0086a3"/>
+  <path d="M785,428 C785,414 797,409 807,419 L895,507 C904,516 904,531 895,540 L838,597 C826,612 812,630 794,644 C818,622 832,600 826,575 C820,553 806,538 785,529 Z" fill="#0086a3"/>
+  <!-- lower jaw, hooking up at the back of the head -->
+  <path d="M411,565 C403,585 397,606 391,637 C420,630 440,626 461,626 C500,626 560,630 636,631 C690,630 740,626 791,611 C775,628 740,640 686,645 C620,653 520,657 461,660 C420,665 380,680 336,713 C322,722 312,733 305,745 C310,705 326,652 356,617 C375,596 393,578 411,565 Z" fill="#0086a3"/>
+  <!-- top of the head, ending in the snout -->
+  <path d="M263,616 C300,545 375,436 476,432 C560,424 640,465 700,503 C740,528 780,545 798,566 C808,578 808,592 804,600 C800,592 790,584 776,576 C744,566 712,550 686,540 C650,520 620,494 586,486 C560,479 530,476 496,478 C460,480 430,488 401,501 C350,525 300,575 263,616 Z" fill="#5a8c00"/>
+  <!-- eye, its top cut parallel to the head; the slit pupil is cut out so any background shows through -->
+  <mask id="pupil">
+    <rect x="490" y="490" width="170" height="140" fill="white"/>
+    <path d="M575,505 L601,512 C602,540 597,568 586,590 C577,568 573,540 575,505 Z" fill="black"/>
+  </mask>
+  <path d="M512,504 C560,504 610,520 640,544 A68,68 0 1 1 512,504 Z" fill="#5a8c00" mask="url(#pupil)"/>
+  <ellipse cx="750" cy="589" rx="15" ry="6" transform="rotate(25 750 589)" fill="#5a8c00"/>
+  <!-- timeline scrubber -->
+  <g stroke-linecap="round">
+    <path d="M380,706 V730 M417,706 V730 M839,706 V730 M876,706 V730" stroke="#8794a1" stroke-width="10"/>
+    <path d="M468,714 H620" stroke="#5a8c00" stroke-width="18"/>
+    <path d="M658,714 H792" stroke="#0086a3" stroke-width="18"/>
+    <circle cx="638" cy="714" r="20" fill="none" stroke="#1c1d20" stroke-width="10"/>
+  </g>
+  <g transform="translate(139.5 903) scale(0.9909) skewX(-15)" fill="none" stroke-width="21" stroke-linecap="square" stroke-linejoin="round">
+    <g color="#5a8c00" stroke="currentColor"><path transform="translate(0 0)" d="M79,-88 H24 Q11,-88 11,-75 V-23.5 Q11,-10.5 24,-10.5 H79 V-46 H48"/><path transform="translate(104 0)" d="M11,-37 H71 V-53 Q71,-66 58,-66 H24 Q11,-66 11,-53 V-23.5 Q11,-10.5 24,-10.5 H70"/><path transform="translate(200 0)" d="M69,-66 H24 Q11,-66 11,-53 V-23.5 Q11,-10.5 24,-10.5 H69"/><path transform="translate(294 0)" d="M11,-88 V-10.5"/><path transform="translate(294 0)" d="M21,-50 L52,-76.5 L78,-76.5 L44,-44 L80,0 L54,0 L21,-30 Z" fill="currentColor" stroke="none"/><path transform="translate(384 0)" d="M24,-66 H58 Q71,-66 71,-53 V-23.5 Q71,-10.5 58,-10.5 H24 Q11,-10.5 11,-23.5 V-53 Q11,-66 24,-66 Z"/></g>
+    <g color="#0086a3" stroke="currentColor"><path transform="translate(496 0)" d="M80,-88 H24 Q11,-88 11,-75 V-63 Q11,-50 24,-50 H66 Q79,-50 79,-37 V-23.5 Q79,-10.5 66,-10.5 H10"/><path transform="translate(600 0)" d="M23,-82 V-23.5 Q23,-10.5 36,-10.5 H51 M9,-66 H50"/><path transform="translate(674 0)" d="M11,-66 V-23.5 Q11,-10.5 24,-10.5 H71 V-66"/><path transform="translate(770 0)" d="M71,-88 V-10.5 H24 Q11,-10.5 11,-23.5 V-53 Q11,-66 24,-66 H71"/><path transform="translate(866 0)" d="M11,-66 V-10.5"/><path transform="translate(866 0)" d="M0.5,-98.5 H21.5 V-86 H0.5 Z" fill="currentColor" stroke="none"/><path transform="translate(902 0)" d="M24,-66 H58 Q71,-66 71,-53 V-23.5 Q71,-10.5 58,-10.5 H24 Q11,-10.5 11,-23.5 V-53 Q11,-66 24,-66 Z"/></g>
+  </g>
+</svg>
